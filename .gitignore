@@ -8,3 +8,8 @@
 # Operating system files
 .DS_Store
 Thumbs.db
+
+# Local environment configuration
+.env
+.env.*
+config/*.env
