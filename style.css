@@ -1,0 +1,160 @@
+
+/* Kodas sugeneruotas naudojant ChatGPT. */
+
+/* Bendrieji nustatymai */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f5f7f5;
+    color: #23332d;
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 0 24px;
+}
+
+/* Puslapio antraštė */
+
+header {
+    background-color: white;
+    border-bottom: 1px solid #dfe6e1;
+    padding: 18px 0;
+}
+
+.header-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    color: #28664d;
+    text-decoration: none;
+}
+
+.status {
+    font-size: 12px;
+    background-color: #e4eee7;
+    color: #28664d;
+    padding: 5px 12px;
+    border-radius: 20px;
+}
+
+/* Projekto pristatymas */
+
+.hero {
+    background-color: #e3eee6;
+    border-radius: 18px;
+    padding: 40px;
+    margin: 32px 0;
+}
+
+.eyebrow {
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    color: #28664d;
+}
+
+h1 {
+    font-size: 38px;
+    line-height: 1.2;
+    margin: 12px 0;
+}
+
+.hero p {
+    max-width: 600px;
+}
+
+/* Vietų filtravimas */
+
+.filters {
+    margin-bottom: 24px;
+}
+
+select {
+    padding: 10px 14px;
+    border: 1px solid #ccd8cf;
+    border-radius: 8px;
+    background-color: white;
+    font-size: 14px;
+}
+
+/* Vietų kortelės */
+
+.location-grid {
+    display: grid;
+    grid-template-columns: repeat(
+        auto-fit, minmax(230px, 1fr)
+    );
+    gap: 20px;
+}
+
+.location-card {
+    background-color: white;
+    border: 1px solid #dfe6e1;
+    border-radius: 14px;
+    padding: 24px;
+}
+
+.location-card h3 {
+    margin: 12px 0 6px;
+}
+
+.tag {
+    display: inline-block;
+    background-color: #e4eee7;
+    color: #28664d;
+    font-size: 12px;
+    padding: 4px 10px;
+    border-radius: 6px;
+}
+
+.details {
+    font-size: 14px;
+    color: #64736a;
+}
+
+.notice {
+    font-size: 13px;
+    color: #64736a;
+    margin: 24px 0;
+}
+
+/* Puslapio apačia */
+
+footer {
+    margin-top: 40px;
+    padding: 24px;
+    background-color: white;
+    border-top: 1px solid #dfe6e1;
+    text-align: center;
+    font-size: 13px;
+    color: #64736a;
+}
+
+footer p {
+    margin: 4px;
+}
+
+/* Pritaikymas telefonams */
+
+@media (max-width: 600px) {
+    .hero {
+        padding: 24px;
+    }
+
+    h1 {
+        font-size: 28px;
+    }
+}
